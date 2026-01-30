@@ -1,4 +1,3 @@
-import React from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { ArrowLeft, Sparkles, Loader2, Calendar } from 'lucide-react';
 import { useNote, useSummarizeNote } from '../hooks/useNotes';

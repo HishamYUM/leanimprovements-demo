@@ -50,7 +50,6 @@ async def summarize_note(
     note = await service.summarize_note(note_id)
     if not note:
         raise HTTPException(status_code=404, detail="Note not found")
-    # If summary is somehow None (it shouldn't be based on service logic), handle it
     if not note.summary:
          raise HTTPException(status_code=500, detail="Summarization failed")
     
